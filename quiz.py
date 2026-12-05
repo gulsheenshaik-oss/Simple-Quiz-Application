@@ -22,3 +22,4 @@ for q, ans in questions:
 
 print("\nYour final score:", score, "/", len(questions))
 # Cherry-pick demonstration
+# Collaboration demo
