@@ -21,4 +21,3 @@ for q, ans in questions:
         print("Wrong! Answer:", ans)
 
 print("\nYour final score:", score, "/", len(questions))
-# Temporary test
